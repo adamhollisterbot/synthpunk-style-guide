@@ -1,0 +1,53 @@
+{
+    "name": "Minimal Dark",
+    "version": "1.0.0",
+    "author": "OpenClaw",
+    "description": "Clean dark theme with subtle blue accents",
+    
+    "colors": {
+        "core": {
+            "black": "#0f0f0f",
+            "white": "#ffffff"
+        },
+        "accent": {
+            "primary": "#5c9eff",
+            "primaryDim": "#4a7fcc",
+            "primaryGlow": "rgba(92, 158, 255, 0.3)",
+            "secondary": "#b794f4",
+            "secondaryDim": "#9270c4",
+            "secondaryGlow": "rgba(183, 148, 244, 0.3)"
+        },
+        "neutral": {
+            "900": "#161616",
+            "800": "#1e1e1e",
+            "700": "#262626",
+            "600": "#303030",
+            "500": "#404040",
+            "400": "#606060",
+            "300": "#808080",
+            "200": "#a0a0a0",
+            "100": "#e0e0e0"
+        },
+        "semantic": {
+            "success": "#48bb78",
+            "successDim": "#38a169",
+            "warning": "#ed8936",
+            "warningDim": "#dd6b20",
+            "error": "#f56565",
+            "errorDim": "#e53e3e",
+            "info": "#4299e1",
+            "infoDim": "#3182ce"
+        }
+    },
+    
+    "typography": {
+        "fontMono": "'SF Mono', Monaco, Consolas, monospace",
+        "fontSans": "-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+    },
+    
+    "effects": {
+        "glowIntensity": "low",
+        "borderRadius": "lg",
+        "animationSpeed": "normal"
+    }
+}

@@ -1,0 +1,53 @@
+{
+    "name": "Synthpunk",
+    "version": "1.0.0",
+    "author": "OpenClaw",
+    "description": "Cyberpunk-inspired dark theme with neon accents",
+    
+    "colors": {
+        "core": {
+            "black": "#000000",
+            "white": "#ffffff"
+        },
+        "accent": {
+            "primary": "#00ffcc",
+            "primaryDim": "#00b894",
+            "primaryGlow": "rgba(0, 255, 204, 0.4)",
+            "secondary": "#ff00ff",
+            "secondaryDim": "#cc00cc",
+            "secondaryGlow": "rgba(255, 0, 255, 0.4)"
+        },
+        "neutral": {
+            "900": "#0a0a0a",
+            "800": "#141414",
+            "700": "#1f1f1f",
+            "600": "#2a2a2a",
+            "500": "#3d3d3d",
+            "400": "#525252",
+            "300": "#737373",
+            "200": "#a3a3a3",
+            "100": "#d4d4d4"
+        },
+        "semantic": {
+            "success": "#00ff88",
+            "successDim": "#00cc6a",
+            "warning": "#ffaa00",
+            "warningDim": "#cc8800",
+            "error": "#ff3366",
+            "errorDim": "#cc2952",
+            "info": "#00aaff",
+            "infoDim": "#0088cc"
+        }
+    },
+    
+    "typography": {
+        "fontMono": "'JetBrains Mono', 'Fira Code', monospace",
+        "fontSans": "-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+    },
+    
+    "effects": {
+        "glowIntensity": "medium",
+        "borderRadius": "md",
+        "animationSpeed": "normal"
+    }
+}
